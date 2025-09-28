@@ -1,0 +1,359 @@
+*{
+   box-sizing: border-box;
+   font-family: 'Playwrite DE Grund',cursive;
+   text-decoration: none;
+   list-style:none;
+   margin:0%;
+   padding:0%;
+}
+
+.header{
+    position:fixed;
+    width:100%;
+    padding: 35px 12%;
+    background-color:black;
+    backdrop-filter: blur(10px);
+    justify-content: space-between;
+    align-items: center;
+    z-index:100px;
+    height:110px;
+}
+
+.navbar a{
+     font-size: 18px;
+     color: white;
+     font-weight : 500;
+     border-bottom: 3px solid transparent;
+     transition: 0.3s ease;
+     margin-left: 40px;
+}
+
+.navbar a:hover,
+.navbar a:active{
+    color:#d43a13;
+    border-bottom: 3px solid #d43a13;
+}
+
+.contact{
+    padding:10px 20px;
+    background-color:#d43a13;
+    color:white;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 16px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: 0.3s ease; 
+    margin-left:800px;
+    line-height: -300px;
+    
+}
+
+.contact:hover{
+    background-color:white;
+    box-shadow: 0 0 25px #d43a13;
+    color:#d43a13;
+}
+
+.span{
+    color:#d43a13;
+}
+
+.section{
+    width:100%;
+    height:800px;
+}
+
+.home{
+     width:100%;
+     background: rgb(241,241,241);
+     display:flex;
+     align-items: center;
+     padding: 10px;
+     gap:7px;
+     padding:60px;
+}
+
+.home-content{
+        max-width: 800px;
+        margin-left:100px;
+}
+
+.home-content h2{
+        font-size: 45px;
+        font-family:'Lucida Sans','Lucide Sans Regular','Lucide Grande','Lucida Sans Unicode',Geneva,verdana,sans-serif;
+}
+
+.home-content h1{
+         font-size:40px;
+         line-height:1.2;
+         font-family:'Lucida Sans','Lucide Sans Regular','Lucide Grande','Lucida Sans Unicode',Geneva,verdana,sans-serif;
+}
+
+
+.home-content p{
+         font-size:18px;
+         margin:25px 0 30px;
+         text-align:justify;
+}
+
+.btn-box{
+       width: 345px;
+       display:flex;
+       gap:2em;
+}
+
+.btn-1{
+     padding: 15px 28px;
+     background-color:#d43a13;
+     color:white;
+     border: 2px solid black;
+     border-radius:8px;
+     font-size: 18px;
+     letter-spacing:1px;
+     font-weight: 600;
+     transition: 0.3s ease;
+     cursor:pointer;
+}
+
+.btn-1:hover{
+     background-color:white;
+     color:#d43a13;
+}
+
+.btn-2{
+     padding: 15px 28px;
+     background-color:#d43a13;
+     color:white;
+     border: 2px solid black;
+     border-radius:8px;
+     font-size: 18px;
+     letter-spacing:1px;
+     font-weight: 600;
+     transition: 0.3s ease;
+     cursor:pointer;
+}
+
+.btn-2:hover{
+     background-color:white;
+     color:#d43a13;
+}
+
+.img-box img{
+     border-radius: 50%;
+     width: 50%;
+     margin-left:200px;
+     box-shadow: 0 0 25px #d43a13,
+                 0 0 50px #d43a13;
+     
+}
+
+::webkit-scrollbar{
+    width: 15px;
+}
+
+::-webkit-scrollbar-thumb{
+     background-color:#d43a13;
+}
+
+.service{
+    display:flex;
+    justify-content:center;
+    background:black;
+    padding:50px;
+    width:100%;
+}
+
+.service h1{
+     color:white;
+     font-size:40px;
+     margin-left:-100px;
+     margin-top:-40px;
+     width:5%;
+     text-align:justify;
+     padding:30px;
+     font-family:'Lucida Sans','Lucide Sans Regular','Lucide Grande','Lucida Sans Unicode',Geneva,verdana,sans-serif; 
+}
+
+.s1{
+    color:white;
+    padding:8px;
+    margin:4px;
+    margin-top:90px;
+    width:22%;
+    text-align:justify;
+    border:2px solid black;
+    border-radius:10px;
+    background-color:#d43a13;
+}
+
+.s1:hover{
+    background-color:white;
+    color:#d43a13;
+    transform:scale(1,0.8)translateY(-1px);
+    transition:0.5s;
+}
+
+.s2{
+    color:white;
+    padding:8px;
+    margin:4px;
+    margin-top:90px;
+    width:22%;
+    text-align:justify;
+    border:2px solid black;
+    border-radius:10px;
+    background-color:#d43a13;
+}
+
+.s2:hover{
+    background-color:white;
+    color:#d43a13;
+    transform:scale(1,0.8)translateY(-1px);
+    transition:0.5s;
+}
+
+.s3{
+    color:white;
+    padding:8px;
+    margin:4px;
+    margin-top:90px;
+    width:22%;
+    text-align:justify;
+    border:2px solid black;
+    border-radius:10px;
+    background-color:#d43a13;
+}
+
+.s3:hover{
+    background-color:white;
+    color:#d43a13;
+    transform:scale(1,0.8)translateY(-1px);
+    transition:0.5s;
+}
+
+.s4{
+    color:white;
+    padding:8px;
+    margin:4px;
+    margin-top:90px;
+    width:22%;
+    text-align:justify;
+    border:2px solid black;
+    border-radius:10px;
+    background-color:#d43a13;
+}
+
+.s4:hover{
+    background-color:white;
+    color:#d43a13;
+    transform:scale(1,0.8)translateY(-1px);
+    transition:0.5s;
+}
+
+.contact-form h2{
+    text-align:center;
+    margin-top: 3px;
+    margin-bottom: 1px;
+    font-size:36px;
+    font-family:'Lucida Sans','Lucide Sans Regular','Lucide Grande','Lucida Sans Unicode',Geneva,verdana,sans-serif;
+}
+
+.contact-form form{
+    max-width:50%;
+    margin:auto;
+    text-align:center;
+    margin-bottom:1px;
+}
+
+.contact-form form .input-box{
+     display:flex;
+     justify-content:center;
+     flex-wrap:wrap;
+}
+
+.contact-form form .input-box input,
+.contact-form form textarea{
+    width:100%;
+    padding:10px;
+    font-size:18px;
+    background:rgb(241,241,241);
+    border-radius:5px;
+    margin:10px;
+    resize:none;
+}
+
+.footer{
+   position:relative;
+   bottom:0;
+   width:100%;
+   padding:40px;
+   background-color:black;
+}
+
+.footer .social a{
+    font-size: 24px;
+    color:white;
+    border:2px solid #d43a13;
+    width: 40px;
+    height:40px;
+    line-height:40px;
+    display: inline-block;
+    text-align:center;
+    border-radius: 50%;
+    margin:10px;
+    box-shadow:inset 0 0 10px #d43a13,
+                     0 0 10px #d43a13;
+    transition:0.3s ease;
+}
+
+.footer .social a:hover{
+      transform:scale(1,1.2)translateY(-4px);
+      border:2px solid #d43a13;
+}
+
+.footer ul{
+  margin-top:0;
+  padding:0;
+  font-size: 18px;
+  line-height:1.6;
+  margin-bottom:0;
+  text-align:center;
+}
+
+.footer ul li a{
+    color:white;
+    border-bottom: 3px solid transparent;
+    transition: 0.3 ease;
+}
+
+.footer ul li a:hover{
+    border-bottom:2px solid #d43a13;
+}
+
+.footer ul li{
+    display: inline-block;
+    padding: 15px;
+}
+
+.footer .copyright{
+   margin-top:15px;
+   text-align:center;
+   font-size:12px;
+   color:white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
